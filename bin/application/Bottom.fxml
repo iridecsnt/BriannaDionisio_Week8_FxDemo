@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="application.BottomController"
+      alignment="CENTER_RIGHT" spacing="8"
+      style="-fx-padding:8; -fx-background-color:#f6f6f6;">
+  <Label text="Today:"/>
+  <Label fx:id="dateLabel" style="-fx-font-weight:bold;"/>
+</HBox>

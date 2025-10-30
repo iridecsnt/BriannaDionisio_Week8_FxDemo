@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+
+<HBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      spacing="16" alignment="CENTER_LEFT" style="-fx-padding:10; -fx-background-color:#f6f6f6;">
+  <ImageView fitHeight="80" preserveRatio="true"><image><Image url="@book.png"/></image></ImageView>
+  <ImageView fitHeight="80" preserveRatio="true"><image><Image url="@sport.png"/></image></ImageView>
+</HBox>
